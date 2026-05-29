@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SSE Scientist Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="side-panel">
+        <div class="brand">
+          <div class="brand-mark">SSE</div>
+          <div>
+            <p class="brand-kicker">AI for Science</p>
+            <h1>SSE Scientist</h1>
+          </div>
+        </div>
+
+        <nav class="page-switch" aria-label="内容切换">
+          <button class="page-tab is-active" type="button" data-page="sse">
+            <span class="tab-index">01</span>
+            <span>
+              <strong>SSE Scientist</strong>
+              <small>自建 agent 框架</small>
+            </span>
+          </button>
+          <button class="page-tab" type="button" data-page="coscientist">
+            <span class="tab-index">02</span>
+            <span>
+              <strong>Co-Scientist</strong>
+              <small>Nature 阅读笔记</small>
+            </span>
+          </button>
+          <button class="page-tab" type="button" data-page="robin">
+            <span class="tab-index">03</span>
+            <span>
+              <strong>Robin</strong>
+              <small>正刊阅读笔记</small>
+            </span>
+          </button>
+        </nav>
+
+        <div class="toc-panel">
+          <p class="toc-title">目录</p>
+          <ol id="toc"></ol>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <section class="hero-band" id="hero">
+          <div class="hero-copy">
+            <p class="eyebrow" id="page-type"></p>
+            <h2 id="page-title"></h2>
+            <p id="page-summary"></p>
+          </div>
+          <div class="hero-metrics" id="page-metrics"></div>
+        </section>
+
+        <section class="article-layout">
+          <article class="article" id="article" aria-live="polite"></article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
